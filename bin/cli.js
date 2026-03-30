@@ -159,7 +159,7 @@ async function main() {
     const compressionRatio = ((1 - outputStats.size / inputStats.size) * 100).toFixed(1);
 
     // 显示结果
-    console.log('\n✅  去除水印完成!');
+    console.log('\n✅ 去除水印完成!');
     console.log(`⏱️ 耗时: ${duration}s`);
     // console.log(`📄 Processed: ${stats.successPages}/${stats.totalPages} pages`);
     // console.log(`📦 Format: ${argv.format.toUpperCase()}${argv.format === 'jpeg' ? ` (quality: ${argv.quality})` : ''}`);
