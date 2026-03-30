@@ -1,0 +1,39 @@
+{
+  "name": "pdfclean",
+  "version": "1.0.0",
+  "description": "Command-line tool to remove watermarks from PDF files using Node.js",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "bin": {
+    "pdfclean": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "jest",
+    "dev": "node bin/cli.js"
+  },
+  "keywords": [
+    "pdf",
+    "watermark",
+    "removal",
+    "image-processing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.97",
+    "jspdf": "^3.0.4",
+    "pdfjs-dist": "^5.5.207",
+    "yargs": "^17.7.2",
+    "chalk": "^4.1.2",
+    "cli-progress": "^3.12.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18.12.0"
+  }
+}
+
